@@ -1,0 +1,3 @@
+export const UP_COUNTER = 'UP_COUNTER';
+export const DOWN_COUNTER = 'DOWN_COUNTER';
+export const TRIGGER_ANIMATION = 'TRIGGER_ANIMATION';
